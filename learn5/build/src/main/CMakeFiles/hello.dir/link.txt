@@ -1,0 +1,1 @@
+/usr/local/bin/x86_64-apple-darwin21-g++-11 -g -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX12.3.sdk -mmacosx-version-min=12.0 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/hello.dir/main.cpp.o -o ../../../bin/hello  -Wl,-rpath,/Users/liujiangtao/Documents/stu_code/cc/cmake_test/learn5/lib ../../../lib/libpoem.dylib 

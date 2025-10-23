@@ -1,0 +1,6 @@
+# CMake generated Testfile for 
+# Source directory: /Users/liujiangtao/Documents/stu_code/cc/cmake_test/learn1
+# Build directory: /Users/liujiangtao/Documents/stu_code/cc/cmake_test/learn1/build
+# 
+# This file includes the relevant testing commands required for 
+# testing this directory and lists subdirectories to be tested as well.

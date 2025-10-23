@@ -1,0 +1,1 @@
+/usr/local/bin/x86_64-apple-darwin21-g++-11 -g -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX12.3.sdk -mmacosx-version-min=12.0 -dynamiclib -Wl,-headerpad_max_install_names -o ../../../lib/libpoem.dylib -install_name @rpath/libpoem.dylib CMakeFiles/poem.dir/poem.cpp.o 
