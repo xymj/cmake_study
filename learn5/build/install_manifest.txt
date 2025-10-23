@@ -1,2 +1,0 @@
-/Users/liujiangtao/Documents/stu_code/cc/cmake_test/learn5/output/bin/hello
-/Users/liujiangtao/Documents/stu_code/cc/cmake_test/learn5/output/lib/libpoem.dylib
